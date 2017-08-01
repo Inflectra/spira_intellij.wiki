@@ -1,4 +1,3 @@
-## Getting Started
 #### Downloading
 If you have not done so already, download our plug-in from [this page](https://plugins.jetbrains.com/plugin/9889-spirateam-plugin)
 #### Opening the SpiraTeam Window
