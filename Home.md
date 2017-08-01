@@ -1,2 +1,2 @@
 ### Welcome to the SpiraTeam Jetbrains Plug-In wiki!
-This plug-in integrates Jetbrains IDE's with [SpiraTeam](http://www.inflectra.com/SpiraTeam/) by [Inflectra Corporation](http://www.inflectra.com)
+This plug-in integrates the [SpiraTeam](http://www.inflectra.com/SpiraTeam/) project management software with all Jetbrains IDEs.
