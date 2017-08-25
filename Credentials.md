@@ -1,3 +1,4 @@
+## What you should put into the Login page
 #### URL
 The base URL you use to access SpiraTeam such as *http://<span></span>doctor/SpiraTeam*
 #### Username
